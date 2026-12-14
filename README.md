@@ -1,74 +1,70 @@
 
-<!-- MCSC | PIXEL CYBERSECURITY THEME -->
+<!-- MCSC // REDSTONE PROTOCOL -->
 
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Moklet Cyber Security Community"/>
+<img src="./assets/redstone-banner.svg" width="100%" alt="MCSC"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=3000&pause=1200&color=E60023&center=true&vCenter=true&width=650&height=50&lines=Inisialisasi+sistem...;Belajar.+Eksplorasi.+Amankan.;Meretas+dengan+etika.;Membangun+pertahanan+digital." alt="Animasi MCSC"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=1500&color=E60023&center=true&vCenter=true&width=650&height=45&lines=REDSTONE+PROTOCOL+%3A+ACTIVE;Eksplorasi+tanpa+batas.;Keamanan+dengan+integritas." alt="Redstone Protocol"/>
 
-![MCSC](https://img.shields.io/badge/MCSC-E60023?style=for-the-badge)
-![SMK Telkom Malang](https://img.shields.io/badge/SMK_TELKOM_MALANG-151515?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/CYBERSECURITY-E60023?style=for-the-badge)
+<sub>EST. SMK TELKOM MALANG</sub>
 
 </div>
 
 ---
 
-### `01` / Tentang Kami
+### ◈ Tentang Kami
 
-**Moklet Cyber Security Community (MCSC)** adalah komunitas
-pegiat keamanan siber dari **SMK Telkom Malang**.
+**Moklet Cyber Security Community (MCSC)** merupakan
+komunitas pegiat keamanan siber dari SMK Telkom Malang.
 
-Kami hadir sebagai ruang pembelajaran, eksplorasi, dan
-kolaborasi bagi generasi muda yang memiliki ketertarikan
-terhadap dunia keamanan siber.
+Sebuah ruang untuk belajar, bereksplorasi, berkolaborasi,
+dan mengembangkan kemampuan di dunia keamanan siber
+dengan menjunjung tinggi etika serta tanggung jawab.
 
-> Memahami celah. Membangun pertahanan. Menjaga integritas.
+> Pengetahuan adalah pertahanan pertama.
 
-### `02` / Domain Eksplorasi
+### ◈ Inventory
 
-| Domain | Fokus Pembelajaran |
+<div align="center">
+
+<img src="./assets/inventory.svg" width="90%" alt="Domain Keamanan Siber"/>
+
+</div>
+
+| Domain | Eksplorasi |
 | :--- | :--- |
-| `01` **Offensive Security** | Pengujian keamanan secara etis. |
-| `02` **Defensive Security** | Perlindungan sistem dan jaringan. |
-| `03` **Digital Forensics** | Investigasi dan analisis bukti digital. |
-| `04` **Capture The Flag** | Pemecahan tantangan keamanan siber. |
-| `05` **Security Research** | Riset dan eksplorasi keamanan teknologi. |
+| `OFFENSIVE` | Pengujian keamanan dan eksplorasi kerentanan. |
+| `DEFENSIVE` | Perlindungan infrastruktur dan sistem digital. |
+| `FORENSICS` | Investigasi dan analisis bukti digital. |
+| `CTF` | Tantangan dan pemecahan masalah keamanan siber. |
+| `RESEARCH` | Riset dan pengembangan pengetahuan. |
 
-### `03` / Prinsip Komunitas
+### ◈ Core Protocol
 
 ```text
-┌─────────────────────────────────────────┐
-│             MCSC // CORE VALUES         │
-├─────────────────────────────────────────┤
-│                                         │
-│  [01] Integritas                        │
-│  [02] Rasa ingin tahu                   │
-│  [03] Kolaborasi                        │
-│  [04] Tanggung jawab                    │
-│                                         │
-└─────────────────────────────────────────┘
+┌─ MCSC / CORE ──────────────────────┐
+│                                    │
+│  [■] Belajar tanpa batas           │
+│  [■] Bereksplorasi dengan etika     │
+│  [■] Bertumbuh melalui kolaborasi   │
+│  [■] Menjaga integritas            │
+│                                    │
+└────────────────────────────────────┘
 ```
-
-### `04` / Teknologi & Eksplorasi
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,kali,python,bash,c,cpp,git,docker&theme=dark" alt="Teknologi"/>
-
-</div>
 
 ---
 
 <div align="center">
 
-**MOKLET CYBER SECURITY COMMUNITY**
+**MCSC — Moklet Cyber Security Community**
 
-SMK Telkom Malang — Malang, Indonesia
+<sub>SMK Telkom Malang · Indonesia</sub>
 
-<sub>Belajar · Berkolaborasi · Mengamankan</sub>
+<br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Pixel Footer"/>
+<img src="./assets/redstone-footer.svg" width="100%" alt="Redstone Footer"/>
+
+<sub>BUILD KNOWLEDGE. DEFEND THE FUTURE.</sub>
 
 </div>
