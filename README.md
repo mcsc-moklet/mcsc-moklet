@@ -1,73 +1,149 @@
 
-<!-- MCSC // PIXEL TERMINAL -->
+<!--
+    MCSC // 8-BIT CYBER WORLD
+    Moklet Cyber Security Community
+    SMK Telkom Malang
+-->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=48&duration=2000&pause=10000&color=E60023&center=true&vCenter=true&width=600&height=110&lines=MCSC" alt="MCSC"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:E60023,100:080808&height=12" width="100%"/>
 
-### MOKLET CYBER SECURITY COMMUNITY
+<br/><br/>
 
-`SMK TELKOM MALANG`
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=65&duration=1800&pause=12000&color=E60023&center=true&vCenter=true&width=700&height=110&lines=MCSC" alt="MCSC"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=E60023&center=true&vCenter=true&width=600&height=45&lines=SYSTEM+ONLINE;Belajar+tanpa+batas.;Meretas+dengan+etika.;Mengamankan+masa+depan." alt="MCSC Terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=1&pause=60000&color=E60023&center=true&vCenter=true&width=750&height=30&lines=MOKLET+CYBER+SECURITY+COMMUNITY" alt="Moklet Cyber Security Community"/>
 
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-E60023?style=flat-square)
-![Community](https://img.shields.io/badge/COMMUNITY-MCSC-151515?style=flat-square)
+`[ S M K  T E L K O M  M A L A N G ]`
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=1500&color=E60023&center=true&vCenter=true&width=650&height=45&lines=MEMUAT+DUNIA+DIGITAL...;BELAJAR+TANPA+BATAS.;MERETAS+DENGAN+ETIKA.;MEMBANGUN+PERTAHANAN." alt="System Animation"/>
+
+![System](https://img.shields.io/badge/SYSTEM-ONLINE-E60023?style=flat-square&labelColor=111111)
+![Mode](https://img.shields.io/badge/MODE-CYBERSECURITY-E60023?style=flat-square&labelColor=111111)
+
+<br/>
+
+`▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓`
 
 </div>
 
----
+<!-- PLAYER PROFILE -->
 
-## ▣ Tentang Kami
+## ▣ PLAYER_PROFILE
+
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║    ██   ██   NAMA   : MCSC                   ║
+║    ██   ██   ASAL   : SMK TELKOM MALANG       ║
+║      ███     KELAS  : CYBER SECURITY          ║
+║     █████    MODE   : COLLABORATIVE          ║
+║     ██ ██    STATUS : ONLINE                 ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
 
 **Moklet Cyber Security Community (MCSC)** merupakan
-komunitas pegiat keamanan siber dari **SMK Telkom Malang**.
+komunitas pegiat keamanan siber dari SMK Telkom Malang.
 
-Kami hadir sebagai ruang untuk belajar, bereksplorasi,
-berkolaborasi, dan mengembangkan kemampuan dalam
-bidang keamanan siber dengan menjunjung tinggi
-etika dan integritas.
+Sebuah ruang bagi generasi muda untuk mempelajari,
+mengeksplorasi, dan mengembangkan kemampuan keamanan
+siber dengan menjunjung tinggi etika serta integritas.
 
-> Pengetahuan adalah fondasi. Integritas adalah pertahanan.
+> Pengetahuan adalah perlengkapan.
+> Integritas adalah pertahanan.
 
-## ▣ Domain Eksplorasi
+<!-- PIXEL DIVIDER -->
+
+<div align="center">
+
+`▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪ ▪`
+
+</div>
+
+## ▣ INVENTORY
+
+<div align="center">
 
 <table>
 <tr>
-<td width="50%">
+<td align="center" width="50%">
+
+<pre>
+        ██
+      ████
+    ████
+  ████
+██  ██
+  ██
+██
+</pre>
+
+**OFFENSIVE SECURITY**
 
 `SLOT_01`
 
-**Offensive Security**
-
-Eksplorasi kerentanan dan pengujian keamanan secara etis.
+Eksplorasi kerentanan dan pengujian keamanan.
 
 </td>
-<td width="50%">
+<td align="center" width="50%">
+
+<pre>
+████████
+██░░░░██
+██░██░██
+██░██░██
+ ██████
+  ████
+   ██
+</pre>
+
+**DEFENSIVE SECURITY**
 
 `SLOT_02`
 
-**Defensive Security**
-
-Perlindungan sistem, jaringan, dan informasi digital.
+Perlindungan sistem dan infrastruktur digital.
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td align="center">
+
+<pre>
+ █████
+██   ██
+██   ██
+ █████
+    ██
+     ██
+      ██
+</pre>
+
+**DIGITAL FORENSICS**
 
 `SLOT_03`
-
-**Digital Forensics**
 
 Investigasi dan analisis bukti digital.
 
 </td>
-<td width="50%">
+<td align="center">
+
+<pre>
+████████
+██░░░░██
+████████
+██
+██
+██
+██
+</pre>
+
+**CAPTURE THE FLAG**
 
 `SLOT_04`
-
-**Capture The Flag**
 
 Eksplorasi melalui tantangan keamanan siber.
 
@@ -75,43 +151,67 @@ Eksplorasi melalui tantangan keamanan siber.
 </tr>
 </table>
 
-## ▣ Core Values
+</div>
+
+<!-- COMMUNITY QUEST -->
+
+## ▣ QUEST_LOG
 
 ```text
-┌─────────────────────────────────────┐
-│ MCSC // CORE PROTOCOL               │
-├─────────────────────────────────────┤
-│                                     │
-│  [+] Integritas                     │
-│  [+] Eksplorasi                     │
-│  [+] Kolaborasi                     │
-│  [+] Tanggung Jawab                 │
-│                                     │
-└─────────────────────────────────────┘
+[■] Mengembangkan pengetahuan keamanan siber.
+
+[■] Bereksplorasi dengan etika dan integritas.
+
+[■] Berkolaborasi dan berbagi pengetahuan.
+
+[■] Membangun kesadaran keamanan digital.
 ```
 
-## ▣ Teknologi & Eksplorasi
+<!-- CORE VALUES -->
+
+## ▣ CORE_VALUES
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,kali,python,bash,c,git,docker&theme=dark" alt="Teknologi"/>
+| `01` | `02` | `03` | `04` |
+| :---: | :---: | :---: | :---: |
+| ◆ | ◆ | ◆ | ◆ |
+| Integritas | Eksplorasi | Kolaborasi | Tanggung Jawab |
 
 </div>
 
----
+<!-- TECHNOLOGY -->
+
+## ▣ TECH_INVENTORY
 
 <div align="center">
 
-`■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■ ■`
+![Linux](https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=E60023)
+![Kali](https://img.shields.io/badge/KALI-111111?style=for-the-badge&logo=kalilinux&logoColor=E60023)
+![Python](https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=E60023)
+![Bash](https://img.shields.io/badge/BASH-111111?style=for-the-badge&logo=gnubash&logoColor=E60023)
+![Git](https://img.shields.io/badge/GIT-111111?style=for-the-badge&logo=git&logoColor=E60023)
 
-**MOKLET CYBER SECURITY COMMUNITY**
+</div>
 
-<sub>SMK Telkom Malang · Indonesia</sub>
+<!-- FOOTER -->
+
+<div align="center">
 
 <br/>
 
-<sub>Belajar. Bereksplorasi. Mengamankan.</sub>
+`▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓`
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:E60023,100:0D0D0D&height=6&section=footer" width="100%"/>
+### ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2500&pause=2000&color=E60023&center=true&vCenter=true&width=650&height=40&lines=PENGETAHUAN+ADALAH+PERTAHANAN.;TERUS+BELAJAR.+TERUS+BERTUMBUH." alt="MCSC Motto"/>
+
+**M O K L E T &nbsp; C Y B E R &nbsp; S E C U R I T Y**
+
+<sub>SMK Telkom Malang · Indonesia</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:E60023,100:080808&height=12" width="100%"/>
 
 </div>
